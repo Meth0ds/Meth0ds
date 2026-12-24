@@ -4,6 +4,8 @@ I build web applications and contribute to desktop software from Spain. I’m pa
 
 ## What I maintain
 
+[**Nexora Desktop**](https://github.com/Meth0ds/Nexora-Desktop) is a local cash ledger for Windows and macOS built with Angular, Tauri and Rust. It tracks cash movements in integer cents, reconciles daily balances and exports reports to PDF, Excel and CSV. [User guide in Spanish](https://github.com/Meth0ds/Nexora-Desktop/blob/main/docs/guia-de-uso.md) · [Installers](https://github.com/Meth0ds/Nexora-releases/releases/latest)
+
 [**UVH Link Manager**](https://github.com/Meth0ds/uvh-link-manager) lets teams manage short links, custom domains and QR codes. I work across the Angular dashboard and Laravel API, with PostgreSQL and Redis behind them.
 
 Three changes that show how I maintain UVH are [testing critical user journeys in Playwright](https://github.com/Meth0ds/uvh-link-manager/pull/17), [adding static analysis to CI](https://github.com/Meth0ds/uvh-link-manager/pull/15) and [building self-service data exports with reauthentication](https://github.com/Meth0ds/uvh-link-manager/pull/26).
